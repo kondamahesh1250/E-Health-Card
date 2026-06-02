@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* {
+  "recordType": "Lab Report",
+  "description": "Blood test results",
+  "diagnosis": "High cholesterol",
+  "treatment": "Advised low-fat diet",
+  "prescribedMedicine": "Atorvastatin 10mg",
+  "remarks": "Follow-up after 2 weeks",
+  "visitDate": "2025-11-12"
+} */
+
+  /* {
+    "description": "Patient complains of persistent cough and mild fever for the past 5 days. Symptoms started gradually with sore throat and fatigue. Patient reports slight headache and loss of appetite. No history of chronic illnesses. Vital signs stable. No difficulty in breathing. Mild congestion observed. Temperature fluctuates between 100-101°F. Patient takes occasional over-the-counter medication for relief. Follow up needed in 5 days to monitor progress.",
+    "diagnosis": "Upper Respiratory Tract Infection",
+    "treatment": "Rest, hydration, and steam inhalation. Avoid exposure to cold. Monitor temperature and symptoms. Encourage intake of warm fluids. Gargle with warm salt water twice daily. Maintain proper hand hygiene. Take antipyretics for fever. Avoid strenuous activity. Sleep adequately. Monitor for worsening symptoms.",
+    "prescribedMedicine": "Paracetamol 500mg, 3 times a day; Cough syrup, 10ml twice daily",
+    "remarks": "Follow up after 5 days if symptoms persist. Advise patient to return immediately if breathing difficulties develop.",
+  } */
